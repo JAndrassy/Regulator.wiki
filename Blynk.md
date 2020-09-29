@@ -18,7 +18,7 @@ Blynk SupertChart widget allows 4 data streams. Every stream can by displayed as
 
 The goal was to create a similar chart as on Fronius SolarWeb, but to combine production and consumption and show the optional consumption of the heater controlled by the Regulator sketch.
 
-First dataset plotted as a green line shows the photovoltaics production, the electricity produced be the panels.
+First dataset plotted as a green line shows the photovoltaics production, the electricity produced by the panels.
 
 Second dataset plotted as yellow filled area is the production without the part fed to grid. 
 
